@@ -1,0 +1,9 @@
+Test ID,Test Case,Input,Expected Result,Actual Result,Status
+TC01,PDF Resume Upload,dummy_ml_engineer_resume.pdf,Resume uploaded successfully,,
+TC02,DOCX Resume Upload,Sample DOCX resume,Resume text extracted,,
+TC03,Skill Extraction,AI Engineer Resume,Technical skills identified,,
+TC04,Job Recommendations,AI Engineer Resume,Top three job roles displayed,,
+TC05,Match Score,AI Engineer Resume,Match scores calculated,,
+TC06,Skill Gap Analysis,Machine Learning Engineer,Found and missing skills displayed,,
+TC07,Learning Roadmap,Resume with missing skills,Learning roadmap generated,,
+TC08,Report Download,Processed resume,Analysis report downloaded,,
